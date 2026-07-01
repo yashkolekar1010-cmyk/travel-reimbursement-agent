@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2026-0203",
+  "employee_id": "EMP-2299",
+  "employee_name": "Karan Shah",
+  "grade": "L2",
+  "destination_city": "Delhi",
+  "trip_start": "2026-06-15",
+  "trip_end": "2026-06-15",
+  "trip_days": 1,
+  "purpose": "Personal add-ons only",
+  "line_items": [
+    {"category": "alcohol", "description": "Bar tab", "amount": 1200, "date": "2026-06-15", "vendor": "Hotel Bar", "receipt_attached": true, "receipt_id": "R-201"},
+    {"category": "entertainment", "description": "Movie + spa", "amount": 900, "date": "2026-06-15", "vendor": "Mall", "receipt_attached": true, "receipt_id": "R-202"},
+    {"category": "fine", "description": "Parking penalty", "amount": 500, "date": "2026-06-15", "vendor": "MCD", "receipt_attached": true, "receipt_id": "R-203"}
+  ]
+}

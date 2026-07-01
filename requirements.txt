@@ -1,0 +1,15 @@
+# Core (required)
+pydantic>=2.5
+fastapi>=0.110
+uvicorn[standard]>=0.27
+langgraph>=0.2
+langchain-core>=0.3
+
+# LLM providers (optional — install only what you use)
+google-generativeai>=0.7   ; python_version >= "3.9"   # Gemini free tier
+# openai>=1.30                                          # OpenAI (uncomment to use)
+requests>=2.31                                          # Ollama (local)
+
+# Dev / demo (optional)
+pytest>=8.0
+streamlit>=1.33

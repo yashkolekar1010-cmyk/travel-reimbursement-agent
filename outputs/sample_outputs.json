@@ -1,0 +1,287 @@
+[
+  {
+    "file": "claim_01_approve.json",
+    "decision": {
+      "claim_id": "CLM-2026-0201",
+      "decision": "Approve",
+      "claimed_amount": 7800.0,
+      "approved_amount": 7800.0,
+      "rejected_amount": 0.0,
+      "deductions": [],
+      "missing_documents": [],
+      "policy_references": [
+        "§ 5. Local Transport",
+        "§ 9. Approval Matrix (by total approved amount)",
+        "§ Overview"
+      ],
+      "reason_codes": [
+        "WITHIN_POLICY"
+      ],
+      "confidence": 0.95,
+      "explanation": "Claimed ₹7800; policy-eligible ₹7800.",
+      "audit_trail": {
+        "retrieved_context": [
+          "§ 5. Local Transport",
+          "§ Overview",
+          "§ 9. Approval Matrix (by total approved amount)"
+        ],
+        "tools_called": [
+          "policy_lookup",
+          "limit_checker",
+          "receipt_completeness_check",
+          "duplicate_detector",
+          "approval_threshold_check"
+        ],
+        "intermediate_checks": [
+          "Intake: 3 line item(s), total ₹7800",
+          "Policy-eligible amount: ₹7800 (deducted ₹0)",
+          "Missing receipts: 0",
+          "Duplicate flags: 0",
+          "Approval band: Auto",
+          "Output validation: PASS"
+        ],
+        "llm_provider": "deterministic"
+      }
+    }
+  },
+  {
+    "file": "claim_02_partial.json",
+    "decision": {
+      "claim_id": "CLM-2026-0202",
+      "decision": "Partially Approve",
+      "claimed_amount": 8700.0,
+      "approved_amount": 5600.0,
+      "rejected_amount": 3100.0,
+      "deductions": [
+        {
+          "item": "lodging ₹6000",
+          "amount": 2000.0,
+          "reason": "Exceeds lodging cap ₹4000 (L1/Tier 1, 1 night(s))",
+          "policy_ref": "§ 3. Lodging"
+        },
+        {
+          "item": "alcohol ₹500",
+          "amount": 500.0,
+          "reason": "'alcohol' is a non-reimbursable category",
+          "policy_ref": "§ 8. Non-Reimbursable Categories"
+        },
+        {
+          "item": "meals ₹1800",
+          "amount": 600.0,
+          "reason": "Exceeds meal per-diem ₹1200 (Tier 1, 1 day(s))",
+          "policy_ref": "§ 4. Meals & Daily Per-Diem"
+        }
+      ],
+      "missing_documents": [],
+      "policy_references": [
+        "§ 3. Lodging",
+        "§ 4. Meals & Daily Per-Diem",
+        "§ 5. Local Transport",
+        "§ 8. Non-Reimbursable Categories",
+        "§ 9. Approval Matrix (by total approved amount)",
+        "§ Overview"
+      ],
+      "reason_codes": [
+        "OVER_LIMIT_DEDUCTIONS"
+      ],
+      "confidence": 0.88,
+      "explanation": "Claimed ₹8700; policy-eligible ₹5600. Deducted ₹3100 (see § 3. Lodging, § 4. Meals & Daily Per-Diem, § 8. Non-Reimbursable Categories).",
+      "audit_trail": {
+        "retrieved_context": [
+          "§ 5. Local Transport",
+          "§ Overview",
+          "§ 9. Approval Matrix (by total approved amount)"
+        ],
+        "tools_called": [
+          "policy_lookup",
+          "limit_checker",
+          "receipt_completeness_check",
+          "duplicate_detector",
+          "approval_threshold_check"
+        ],
+        "intermediate_checks": [
+          "Intake: 4 line item(s), total ₹8700",
+          "Policy-eligible amount: ₹5600 (deducted ₹3100)",
+          "Missing receipts: 0",
+          "Duplicate flags: 0",
+          "Approval band: Auto",
+          "Output validation: PASS"
+        ],
+        "llm_provider": "deterministic"
+      }
+    }
+  },
+  {
+    "file": "claim_03_reject.json",
+    "decision": {
+      "claim_id": "CLM-2026-0203",
+      "decision": "Reject",
+      "claimed_amount": 2600.0,
+      "approved_amount": 0.0,
+      "rejected_amount": 2600.0,
+      "deductions": [
+        {
+          "item": "alcohol ₹1200",
+          "amount": 1200.0,
+          "reason": "'alcohol' is a non-reimbursable category",
+          "policy_ref": "§ 8. Non-Reimbursable Categories"
+        },
+        {
+          "item": "entertainment ₹900",
+          "amount": 900.0,
+          "reason": "'entertainment' is a non-reimbursable category",
+          "policy_ref": "§ 8. Non-Reimbursable Categories"
+        },
+        {
+          "item": "fine ₹500",
+          "amount": 500.0,
+          "reason": "'fine' is a non-reimbursable category",
+          "policy_ref": "§ 8. Non-Reimbursable Categories"
+        }
+      ],
+      "missing_documents": [],
+      "policy_references": [
+        "§ 8. Non-Reimbursable Categories",
+        "§ 9. Approval Matrix (by total approved amount)",
+        "§ Overview"
+      ],
+      "reason_codes": [
+        "NOTHING_REIMBURSABLE"
+      ],
+      "confidence": 0.9,
+      "explanation": "Claimed ₹2600; policy-eligible ₹0. Deducted ₹2600 (see § 8. Non-Reimbursable Categories).",
+      "audit_trail": {
+        "retrieved_context": [
+          "§ Overview",
+          "§ 9. Approval Matrix (by total approved amount)",
+          "§ 8. Non-Reimbursable Categories"
+        ],
+        "tools_called": [
+          "policy_lookup",
+          "limit_checker",
+          "receipt_completeness_check",
+          "duplicate_detector",
+          "approval_threshold_check"
+        ],
+        "intermediate_checks": [
+          "Intake: 3 line item(s), total ₹2600",
+          "Policy-eligible amount: ₹0 (deducted ₹2600)",
+          "Missing receipts: 0",
+          "Duplicate flags: 0",
+          "Approval band: Auto",
+          "Output validation: PASS"
+        ],
+        "llm_provider": "deterministic"
+      }
+    }
+  },
+  {
+    "file": "claim_04_manual_missing_receipt.json",
+    "decision": {
+      "claim_id": "CLM-2026-0204",
+      "decision": "Manual Review",
+      "claimed_amount": 6500.0,
+      "approved_amount": 6200.0,
+      "rejected_amount": 300.0,
+      "deductions": [
+        {
+          "item": "meals ₹1500",
+          "amount": 300.0,
+          "reason": "Exceeds meal per-diem ₹1200 (Tier 1, 1 day(s))",
+          "policy_ref": "§ 4. Meals & Daily Per-Diem"
+        }
+      ],
+      "missing_documents": [
+        "lodging ₹5000 (Lemon Tree)"
+      ],
+      "policy_references": [
+        "§ 2. City Tiers",
+        "§ 4. Meals & Daily Per-Diem",
+        "§ 9. Approval Matrix (by total approved amount)",
+        "§ Overview"
+      ],
+      "reason_codes": [
+        "MISSING_RECEIPT"
+      ],
+      "confidence": 0.55,
+      "explanation": "Claimed ₹6500; policy-eligible ₹6200. Deducted ₹300 (see § 4. Meals & Daily Per-Diem). 1 mandatory receipt(s) missing (§ 7).",
+      "audit_trail": {
+        "retrieved_context": [
+          "§ Overview",
+          "§ 9. Approval Matrix (by total approved amount)",
+          "§ 2. City Tiers"
+        ],
+        "tools_called": [
+          "policy_lookup",
+          "limit_checker",
+          "receipt_completeness_check",
+          "duplicate_detector",
+          "approval_threshold_check"
+        ],
+        "intermediate_checks": [
+          "Intake: 2 line item(s), total ₹6500",
+          "Policy-eligible amount: ₹6200 (deducted ₹300)",
+          "Missing receipts: 1",
+          "Duplicate flags: 0",
+          "Approval band: Auto",
+          "Output validation: PASS"
+        ],
+        "llm_provider": "deterministic"
+      }
+    }
+  },
+  {
+    "file": "claim_05_manual_highvalue_duplicate.json",
+    "decision": {
+      "claim_id": "CLM-2026-0205",
+      "decision": "Manual Review",
+      "claimed_amount": 42200.0,
+      "approved_amount": 40200.0,
+      "rejected_amount": 2000.0,
+      "deductions": [
+        {
+          "item": "lodging ₹30000",
+          "amount": 2000.0,
+          "reason": "Exceeds lodging cap ₹28000 (L3/Tier 1, 4 night(s))",
+          "policy_ref": "§ 3. Lodging"
+        }
+      ],
+      "missing_documents": [],
+      "policy_references": [
+        "§ 3. Lodging",
+        "§ 6. Airfare / Long-Distance Travel",
+        "§ 7. Receipt Requirements",
+        "§ Overview"
+      ],
+      "reason_codes": [
+        "SUSPECTED_DUPLICATE",
+        "DUPLICATE_FLAG"
+      ],
+      "confidence": 0.55,
+      "explanation": "Claimed ₹42200; policy-eligible ₹40200. Deducted ₹2000 (see § 3. Lodging). Possible duplicate detected (§ 10). Requires Manager approval. (§ 9).",
+      "audit_trail": {
+        "retrieved_context": [
+          "§ 6. Airfare / Long-Distance Travel",
+          "§ 7. Receipt Requirements",
+          "§ Overview"
+        ],
+        "tools_called": [
+          "policy_lookup",
+          "limit_checker",
+          "receipt_completeness_check",
+          "duplicate_detector",
+          "approval_threshold_check"
+        ],
+        "intermediate_checks": [
+          "Intake: 3 line item(s), total ₹42200",
+          "Policy-eligible amount: ₹40200 (deducted ₹2000)",
+          "Missing receipts: 0",
+          "Duplicate flags: 1",
+          "Approval band: Manager",
+          "Output validation: PASS"
+        ],
+        "llm_provider": "deterministic"
+      }
+    }
+  }
+]

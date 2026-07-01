@@ -1,0 +1,15 @@
+{
+  "claim_id": "CLM-2026-0204",
+  "employee_id": "EMP-2231",
+  "employee_name": "Ravi Menon",
+  "grade": "L2",
+  "destination_city": "Pune",
+  "trip_start": "2026-06-18",
+  "trip_end": "2026-06-18",
+  "trip_days": 1,
+  "purpose": "Site visit",
+  "line_items": [
+    {"category": "lodging", "description": "Hotel 1 night", "amount": 5000, "date": "2026-06-18", "vendor": "Lemon Tree", "receipt_attached": false},
+    {"category": "meals", "description": "Meals", "amount": 1500, "date": "2026-06-18", "vendor": "Cafe", "receipt_attached": true, "receipt_id": "R-301"}
+  ]
+}

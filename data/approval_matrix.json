@@ -1,0 +1,10 @@
+{
+  "currency": "INR",
+  "bands": [
+    { "max": 25000, "level": "Auto", "manual_review": false, "note": "Auto-approve if within policy and receipts complete." },
+    { "max": 75000, "level": "Manager", "manual_review": true, "note": "Requires Manager approval." },
+    { "max": null, "level": "Manager + Finance", "manual_review": true, "note": "Requires Manager and Finance approval." }
+  ],
+  "confidence_manual_review_threshold": 0.60,
+  "last_minute_airfare_flag": 15000
+}

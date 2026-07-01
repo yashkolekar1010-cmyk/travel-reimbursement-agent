@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2026-0201",
+  "employee_id": "EMP-2231",
+  "employee_name": "Ravi Menon",
+  "grade": "L2",
+  "destination_city": "Pune",
+  "trip_start": "2026-06-10",
+  "trip_end": "2026-06-11",
+  "trip_days": 2,
+  "purpose": "Client workshop",
+  "line_items": [
+    {"category": "lodging", "description": "Hotel 1 night", "amount": 5000, "date": "2026-06-10", "vendor": "Ginger Hotels", "receipt_attached": true, "receipt_id": "R-001"},
+    {"category": "meals", "description": "Meals 2 days", "amount": 2000, "date": "2026-06-11", "vendor": "Various", "receipt_attached": true, "receipt_id": "R-002"},
+    {"category": "local_transport", "description": "Airport cab", "amount": 800, "date": "2026-06-10", "vendor": "Uber", "receipt_attached": true, "receipt_id": "R-003"}
+  ]
+}

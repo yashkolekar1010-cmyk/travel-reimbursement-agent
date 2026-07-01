@@ -1,0 +1,23 @@
+{
+  "currency": "INR",
+  "lodging_per_night": {
+    "L1": { "Tier 1": 4000, "Tier 2": 3000, "Tier 3": 2200 },
+    "L2": { "Tier 1": 5500, "Tier 2": 4000, "Tier 3": 3000 },
+    "L3": { "Tier 1": 7000, "Tier 2": 5000, "Tier 3": 3800 },
+    "M1": { "Tier 1": 9000, "Tier 2": 6500, "Tier 3": 5000 }
+  },
+  "meals_per_day": { "Tier 1": 1200, "Tier 2": 900, "Tier 3": 700 },
+  "local_transport_per_day": 1000,
+  "receipt_mandatory_threshold": 500,
+  "always_receipt_categories": ["lodging", "airfare"],
+  "non_reimbursable_categories": [
+    "alcohol", "minibar", "entertainment", "spa", "gym",
+    "fine", "penalty", "shopping", "gift"
+  ],
+  "laundry_trip_days_exception": 5,
+  "laundry_per_day_cap": 500,
+  "city_tiers": {
+    "Tier 1": ["mumbai", "delhi", "new delhi", "bengaluru", "bangalore", "hyderabad", "chennai", "pune", "kolkata"],
+    "Tier 2": ["nagpur", "indore", "jaipur", "coimbatore", "nashik", "surat", "lucknow"]
+  }
+}

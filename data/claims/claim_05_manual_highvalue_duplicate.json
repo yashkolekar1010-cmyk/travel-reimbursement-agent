@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2026-0205",
+  "employee_id": "EMP-1042",
+  "employee_name": "Sunita Iyer",
+  "grade": "L3",
+  "destination_city": "Mumbai",
+  "trip_start": "2026-06-20",
+  "trip_end": "2026-06-23",
+  "trip_days": 4,
+  "purpose": "Conference + client visits",
+  "line_items": [
+    {"category": "airfare", "description": "Flight", "amount": 8200, "date": "2025-05-12", "vendor": "IndiGo", "receipt_attached": true, "receipt_id": "R-401"},
+    {"category": "lodging", "description": "Hotel 4 nights", "amount": 30000, "date": "2026-06-20", "vendor": "Trident", "receipt_attached": true, "receipt_id": "R-402"},
+    {"category": "meals", "description": "Meals 4 days", "amount": 4000, "date": "2026-06-23", "vendor": "Various", "receipt_attached": true, "receipt_id": "R-403"}
+  ]
+}
